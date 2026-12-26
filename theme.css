@@ -1,0 +1,15 @@
+/* Automatic light and dark theme */
+:root { color-scheme: light dark; }
+@media (prefers-color-scheme: dark) {
+ :root { --accent:#c8adee; --accent-dark:#e0cdfa; --accent-soft:#33263f; --page:#19151f; --ink:#f3eff8; --line:#81758d; --surface:#292330; }
+ body {background:var(--page);color:var(--ink)}
+ header,.project,footer,.home #work,.home #about,.stat,.process li {border-color:var(--line)}
+ .stat,.skip,.lightbox {background:var(--surface);color:var(--ink)}
+ .tile,.strip>.tile,.strip>.tile:nth-child(2),.strip>.tile:nth-child(3),.cards .single-cover>.tile {background:#302a38;color:var(--ink)}
+ .tile.purple,.strip>.tile.purple,.cards .single-cover>.tile.purple {background:#3b2b4d;color:var(--ink)}
+ .home .cards .single-cover>.jak-cover {background:#2b303d;color:var(--ink)}
+ .gallery img,.cards img,.strip>img,.cards .single-cover>img,.home .cards .single-cover>img.plants-cover,.zoom {background:var(--surface);border-color:var(--line)}
+ .track {background:#494052}
+ button[aria-pressed=true],button:hover,.cards>a:hover .cta,.cards>a:focus-visible .cta {color:#21152d;background:var(--accent);border-color:var(--accent)}
+ .lightbox {border-color:var(--line)}
+}
